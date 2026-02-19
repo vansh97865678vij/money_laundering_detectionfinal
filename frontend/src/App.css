@@ -1,0 +1,42 @@
+/* App.css – minimal reset on top of Vite defaults */
+body {
+  display: block !important;
+  place-items: unset !important;
+  min-width: unset !important;
+  min-height: unset !important;
+  margin: 0;
+  overflow: hidden;
+  height: 100%;
+}
+
+h1,
+h2,
+h3 {
+  font-size: unset;
+  line-height: unset;
+}
+
+button {
+  border-radius: unset;
+  border: none;
+  padding: 0;
+  font-size: inherit;
+  font-family: inherit;
+  background: none;
+  cursor: pointer;
+  transition: none;
+}
+
+button:hover {
+  border-color: unset;
+}
+
+button:focus,
+button:focus-visible {
+  outline: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
